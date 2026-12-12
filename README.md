@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Osinachi Michael 👋</h1>
-<h3 align="center">Senior Backend-Focused Software Engineer | Full-Stack Systems | AI Automation</h3>
+<h3 align="center">Backend-Focused Software Engineer | Full-Stack Systems | AI Automation</h3>
 
 <p align="center">
   <a href="https://osinachi-michael.techclimesolutions.com/"><img src="https://img.shields.io/badge/Portfolio-osinachi-michael.techclimesolutions.com-1834ae?style=for-the-badge" /></a>
