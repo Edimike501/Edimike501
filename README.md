@@ -12,7 +12,7 @@
 
 ### 🧭 About Me
 
-I'm a backend-focused Software Engineer with **5+ years of experience** designing and shipping scalable web platforms, authentication systems, and automation-driven applications. My core strength is architecture — APIs, data models, and systems that stay reliable under real production load — with full-stack range across React/Next.js when the project calls for it.
+I'm a backend-focused Software Engineer with **4+ years of experience** designing and shipping scalable web platforms, authentication systems, and automation-driven applications. My core strength is architecture — APIs, data models, and systems that stay reliable under real production load — with full-stack range across React/Next.js when the project calls for it.
 
 - 🔭 Currently **CTO at Techclime Solutions**, where I run a backend development bootcamp and lead platform architecture
 - 💼 Senior Backend Engineer at **Yunospace**, building multi-tenant logistics infrastructure
